@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="75 80 330 330">
+<defs>
+<radialGradient id="background"><stop stop-color="#FFF5FA"/><stop offset="1" stop-color="#FFE3F0"/></radialGradient>
+<linearGradient id="fabric" x1="0" x2="1"><stop stop-color="#99004F"/><stop offset=".35" stop-color="#D60B77"/><stop offset=".65" stop-color="#D60B77"/><stop offset="1" stop-color="#99004F"/></linearGradient>
+<radialGradient id="shape" cx=".42" cy=".35" r=".72"><stop stop-color="#F452A7"/><stop offset=".7" stop-color="#D30B75"/><stop offset="1" stop-color="#AD005A"/></radialGradient>
+<linearGradient id="waist" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#BB0062"/><stop offset="1" stop-color="#CE0B71"/></linearGradient>
+</defs>
+<path fill="url(#background)" d="M0 0h480v600H0z"/>
+<circle cx="240" cy="300" r="211" fill="none" stroke="#F2DCE7" stroke-width="1.5"/>
+<ellipse cx="240" cy="546" rx="145" ry="12" fill="#C8006A" opacity=".07"/>
+<path d="M144 102 Q240 86 336 102 Q342 154 370 201 Q414 281 371 365 L347 510 Q294 530 251 510 L240 375 L229 510 Q186 530 133 510 L109 365 Q66 281 110 201 Q138 154 144 102Z" fill="url(#fabric)" stroke="#A50056" stroke-width="2"/>
+<path d="M113 210 C136 162 196 161 225 207 C242 238 245 293 224 323 C204 356 146 363 116 327 C91 295 91 248 113 210Z" fill="url(#shape)"/>
+<path d="M255 207 C284 161 344 162 367 210 C389 248 389 295 364 327 C334 363 276 356 256 323 C235 293 238 238 255 207Z" fill="url(#shape)"/>
+<path d="M144 102Q240 86 336 102L347 151Q240 135 133 151Z" fill="url(#waist)"/>
+<path d="M240 139V361" fill="none" stroke="#8F064E" stroke-width="2" opacity=".5"/>
+<path d="M124 373Q168 391 217 368 M263 368Q312 391 356 373" fill="none" stroke="#FF8FCB" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+<path d="M240 102v23" stroke="#FF8FCB" stroke-width="1" opacity=".5"/>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "name": "Glúteo de Carnaval",
+  "short_name": "Glúteo",
+  "lang": "es",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#C8006A",
+  "icons": [
+    { "src": "brand/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "brand/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "brand/apple-touch-icon-180.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
