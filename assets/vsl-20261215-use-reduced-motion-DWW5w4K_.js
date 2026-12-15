@@ -1,0 +1,1 @@
+import{Ct as e,Tt as t,d as n,l as r,u as i}from"./vsl-20261215-is-svg-component-CTMToco1.js";var a=t(e(),1);function o(){!i.current&&r();let[e]=(0,a.useState)(n.current);return e}export{o as t};
